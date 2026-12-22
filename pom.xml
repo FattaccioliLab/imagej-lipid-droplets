@@ -13,12 +13,12 @@
 	</parent>
 
 	<groupId>fr.sorbonne-universite</groupId>
-	<artifactId>lipid-droplets-characterization</artifactId>
+	<artifactId>imagej-lipid-droplets</artifactId>
 	<version>1.0.0</version>
 
 	<name>Lipid Droplets Characterization</name>
 	<description>Fiji plugin that aims to characterize the surface fluorescence and size distribution of microparticles.</description>
-	<url>https://github.com/FattaccioliLab/LipidDroplets_Characterization</url>
+	<url>https://github.com/FattaccioliLab/imagej-lipid-droplets</url>
 	<inceptionYear>2026</inceptionYear>
 	<organization>
 		<name>Sorbonne Université</name>
@@ -69,14 +69,14 @@
 	</mailingLists>
 
 	<scm>
-		<connection>scm:git:git://github.com/FattaccioliLab/LipidDroplets_Characterization.git</connection>
-		<developerConnection>scm:git:git@github.com:FattaccioliLab/LipidDroplets_Characterization.git</developerConnection>
+		<connection>scm:git:git://github.com/FattaccioliLab/imagej-lipid-droplets.git</connection>
+		<developerConnection>scm:git:git@github.com:FattaccioliLab/imagej-lipid-droplets.git</developerConnection>
 		<tag>HEAD</tag>
-		<url>https://github.com/FattaccioliLab/LipidDroplets_Characterization</url>
+		<url>https://github.com/FattaccioliLab/imagej-lipid-droplets</url>
 	</scm>
 	<issueManagement>
 		<system>GitHub Issues</system>
-		<url>http://github.com/FattaccioliLab/LipidDroplets_Characterization/issues</url>
+		<url>http://github.com/FattaccioliLab/imagej-lipid-droplets/issues</url>
 	</issueManagement>
 	<ciManagement>
 		<system>None</system>

@@ -16,7 +16,7 @@ This project is licensed under the GPL-3.0 license.
 
 ## Download and Installation
 
-You can download the latest version of the plugin's `.jar` file from the [releases page](https://github.com/FattaccioliLab/lipid-droplets-characterization/releases).
+You can download the latest version of the plugin's `.jar` file from the [releases page](https://github.com/FattaccioliLab/imagej-lipid-droplets/releases).
 
 To install it, simply place the `.jar` file into the **plugins** folder of your Fiji directory. If installed correctly, you will be able to find **Lipid Droplets Characterization** at the bottom of the Plugins menu in Fiji.
 
